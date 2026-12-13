@@ -58,3 +58,8 @@ It should not replace professional security testing, code reviews or dedicated s
 ## Acknowledgements
 
 Developed as part of a technology and cybersecurity learning project from Maya Menon's NextWork course.
+
+## Project Demonstration
+
+### Vulnerability Analysis
+![Security Report](screenshots/vulnerability-report.png)
